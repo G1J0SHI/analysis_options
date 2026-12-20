@@ -1,3 +1,7 @@
+## 2.1.0
+
+- Update rules
+
 ## 2.0.1
 
 - Update homepage
