@@ -1,16 +1,11 @@
 name: example
-description: Analysis Options Example.
-
+description: Example verifying package:analysis_options lint rules.
 publish_to: "none"
-
-version: 2.0.0+3
+version: 1.0.0
 
 environment:
-  sdk: ">=2.17.0 <3.0.0"
-
-dependencies:
-  flutter:
-    sdk: flutter
+  sdk: ^3.14.0
 
 dev_dependencies:
-  analysis_options: any
+  analysis_options:
+    path: ../
